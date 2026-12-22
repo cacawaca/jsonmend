@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 559" width="1200" height="559" role="img" aria-label="jsonmend: Valid JSON out of a messy model answer">
+<clipPath id="c"><rect width="1200" height="559" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="559" fill="#15181B"/>
+<rect width="1200" height="196" fill="#6FCFB0"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">jsonmend</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">Valid JSON out of a messy model answer</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Building AI apps</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#6FCFB0">$</tspan><tspan fill="#fff"> cat answer.txt</tspan></text>
+<text x="48" y="273" xml:space="preserve">Of course! Here is the order you asked about:</text>
+<text x="48" y="300" xml:space="preserve"></text>
+<text x="48" y="327" xml:space="preserve">```json</text>
+<text x="48" y="354" xml:space="preserve">{</text>
+<text x="48" y="381" xml:space="preserve">  'customer': {name: "Dana", "vip": True},</text>
+<text x="48" y="408" xml:space="preserve">  "note": "She said "call after 6", then hung up.",</text>
+<text x="48" y="435" xml:space="preserve">  "items": [</text>
+<text x="48" y="462" xml:space="preserve">    {"sku": "A-1", "qty": 2}</text>
+<text x="48" y="489" xml:space="preserve">    {"sku": "B-7", "qty": 1, "pri</text>
+<text x="48" y="516" xml:space="preserve">```</text>
+</g>
+<rect y="499" width="1200" height="60" fill="url(#f)"/><defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#15181B" stop-opacity="0"/><stop offset="1" stop-color="#15181B"/></linearGradient></defs>
+</g>
+</svg>
